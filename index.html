@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing Plans | CloudNest</title>
+  <meta name="description" content="Responsive SaaS pricing cards with a Monthly/Yearly billing toggle.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="pricing" aria-labelledby="pricing-title">
+      <header class="pricing__header">
+        <p class="eyebrow">Pricing</p>
+        <h2 id="pricing-title">Simple plans that grow with you</h2>
+        <p class="lead">Pick a plan, switch billing any time. Save about 20% when you pay yearly.</p>
+
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button type="button" id="monthly" class="toggle__btn active" aria-pressed="true">Monthly</button>
+          <button type="button" id="yearly" class="toggle__btn" aria-pressed="false">
+            Yearly <span class="toggle__save">Save 20%</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="cards">
+        <!-- Starter -->
+        <article class="card card--starter">
+          <h3 class="card__name">Starter</h3>
+          <p class="card__desc">For individuals trying things out.</p>
+          <p class="card__price">
+            <span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>1 project</li>
+            <li>5 GB cloud storage</li>
+            <li>Basic analytics</li>
+            <li>Email support</li>
+            <li>Community access</li>
+          </ul>
+          <a href="#" class="btn btn--outline">Get Starter</a>
+        </article>
+
+        <!-- Pro (Popular) -->
+        <article class="card card--pro">
+          <span class="ribbon ribbon--popular">Popular</span>
+          <h3 class="card__name">Pro</h3>
+          <p class="card__desc">For freelancers and growing creators.</p>
+          <p class="card__price">
+            <span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>10 projects</li>
+            <li>50 GB cloud storage</li>
+            <li>Advanced analytics</li>
+            <li>Priority email support</li>
+            <li>Custom domain</li>
+          </ul>
+          <a href="#" class="btn btn--solid">Get Pro</a>
+        </article>
+
+        <!-- Team (Best Value) -->
+        <article class="card card--team">
+          <span class="ribbon ribbon--value">Best Value</span>
+          <h3 class="card__name">Team</h3>
+          <p class="card__desc">For teams that ship together.</p>
+          <p class="card__price">
+            <span class="currency">₹</span><span class="price" data-monthly="1999" data-yearly="19190">1999</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>Unlimited projects</li>
+            <li>500 GB cloud storage</li>
+            <li>Team dashboards</li>
+            <li>24/7 chat support</li>
+            <li>10 team seats</li>
+          </ul>
+          <a href="#" class="btn btn--outline">Get Team</a>
+        </article>
+      </div>
+
+      <p class="note">All prices are sample values for demonstration only.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
